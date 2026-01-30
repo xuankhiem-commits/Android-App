@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/sachctlayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    tools:context=".TrangSucChitietActivity">
+
+    <!-- Thanh nút bấm ở dưới cùng -->
+    <LinearLayout
+        android:id="@+id/layoutMuaHang"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:orientation="horizontal"
+        android:padding="5dp">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnThemgiohang"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_margin="5dp"
+            android:layout_weight="1"
+            android:background="@drawable/button_background"
+            android:drawableLeft="@drawable/outline_add_shopping_cart_24"
+            android:drawableTint="@color/white"
+            android:paddingLeft="20dp"
+            android:text="Thêm giỏ hàng"
+            android:textColor="@color/white"
+            android:textStyle="bold" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnMuangay"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_margin="5dp"
+            android:layout_weight="1"
+            android:background="@drawable/button_background"
+            android:text="Mua ngay"
+            android:textColor="@color/white"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/layoutMuaHang">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <com.google.android.material.appbar.MaterialToolbar
+                android:id="@+id/toolbarCT"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:background="@color/background" />
+
+            <androidx.viewpager2.widget.ViewPager2
+                android:id="@+id/viewpager2Slide"
+                android:layout_width="match_parent"
+                android:layout_height="200dp" />
+
+            <me.relex.circleindicator.CircleIndicator3
+                android:id="@+id/circleIndicator3"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_gravity="center"
+                android:layout_margin="5dp"
+                app:ci_drawable="@drawable/indicator_shape" />
+
+            <TableLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="8dp">
+
+                <TableRow>
+                    <TextView
+                        android:layout_width="150dp"
+                        android:text="Tên sản phẩm :"
+                        android:textColor="@color/black"
+                        android:textStyle="bold" />
+                    <TextView
+                        android:id="@+id/tvTenspct"
+                        android:textColor="@color/black"
+                        android:text="Sản phẩm" />
+                </TableRow>
+
+                <TableRow>
+                    <TextView
+                        android:layout_width="150dp"
+                        android:text="Giá bán :"
+                        android:textColor="@color/black"
+                        android:textStyle="bold" />
+                    <TextView
+                        android:id="@+id/tvGiaspct"
+                        android:text="100.000"
+                        android:textColor="@color/red" />
+                </TableRow>
+
+                <TableRow>
+                    <TextView
+                        android:layout_width="150dp"
+                        android:text="Chủ đề :"
+                        android:textColor="@color/black"
+                        android:textStyle="bold" />
+                    <TextView
+                        android:id="@+id/tvChudect"
+                        android:textColor="@color/black"
+                        android:text="Thông tin" />
+                </TableRow>
+
+                <TableRow>
+                    <TextView
+                        android:layout_width="150dp"
+                        android:text="Ngày cập nhật :"
+                        android:textColor="@color/black"
+                        android:textStyle="bold" />
+                    <TextView
+                        android:id="@+id/tvNgaycapnhatct"
+                        android:textColor="@color/black"
+                        android:text="2025-09-30" />
+                </TableRow>
+
+                <TableRow>
+                    <TextView
+                        android:layout_width="150dp"
+                        android:text="Số lượng bán :"
+                        android:textColor="@color/black"
+                        android:textStyle="bold" />
+                    <TextView
+                        android:id="@+id/tvSLbanct"
+                        android:textColor="@color/black"
+                        android:text="109" />
+                </TableRow>
+
+                <TableRow>
+                    <TextView
+                        android:layout_width="150dp"
+                        android:text="Số lượng mua:"
+                        android:textColor="@color/black"
+                        android:textStyle="bold" />
+                    <Spinner
+                        android:id="@+id/spinnerSLmua"
+                        android:layout_height="48dp"
+                        android:backgroundTint="@color/black" />
+                </TableRow>
+            </TableLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@color/background"
+                android:gravity="center"
+                android:text="Thông tin chi tiết sản phẩm"
+                android:textColor="@color/white"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvMotact"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:textColor="@color/black"
+                android:text="Mô tả sản phẩm" />
+
+            <!-- === KHU VỰC NHẬP BÌNH LUẬN MỚI === -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="16dp"
+                android:background="@color/background"
+                android:gravity="center"
+                android:text="Viết đánh giá của bạn"
+                android:textColor="@color/white"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:background="@color/white">
+
+                <RatingBar
+                    android:id="@+id/rbUserRating"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:numStars="5"
+                    android:stepSize="0.5"
+                    android:rating="5"
+                    android:progressTint="#FFC107"
+                    android:layout_gravity="center_horizontal" />
+
+                <EditText
+                    android:id="@+id/edtReviewComment"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:backgroundTint="#C9A76B"
+                    android:hint="Nhập nhận xét của bạn tại đây..."
+                    android:textColor="@color/black"
+                    android:textColorHint="#808080"
+                    android:minLines="2"
+                    android:gravity="top" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnSubmitReview"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:layout_gravity="end"
+                    android:background="@drawable/button_background"
+                    android:text="Gửi đánh giá"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:paddingHorizontal="24dp" />
+            </LinearLayout>
+
+            <!-- DANH SÁCH CÁC ĐÁNH GIÁ ĐÃ CÓ -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="8dp"
+                android:background="@color/background"
+                android:gravity="center"
+                android:text="Các đánh giá từ khách hàng"
+                android:textColor="@color/white"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="16dp"
+                android:background="@color/background"
+                android:gravity="center"
+                android:text="Sản phẩm tương tự"
+                android:textColor="@color/white"
+                android:textStyle="bold" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvDanhGia"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"
+                android:padding="8dp"
+                tools:listitem="@layout/item_danhgia" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvSanPhamTuongTu"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="8dp"
+                android:clipToPadding="false"
+                android:orientation="horizontal"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                tools:listitem="@layout/item_trangsuc" />
+        </LinearLayout>
+    </ScrollView>
+
+</RelativeLayout>

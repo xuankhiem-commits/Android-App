@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:id="@+id/mnCart"
+        android:title="Shop"
+        android:icon="@drawable/ic_baseline_shopping_cart_24"/>
+    <item android:id="@+id/mnFavorite"
+        android:title="Favorite"
+        android:icon="@drawable/ic_baseline_trip_origin_24"/>
+    <item android:title=""
+        android:id="@+id/mnHomeHidden"/>
+    <item android:id="@+id/mnnotifications"
+        android:title="Thông báo"
+        android:icon="@drawable/ic_baseline_notifications_24"/>
+    <item android:id="@+id/mnaccount"
+        android:title="Acount"
+        android:icon="@drawable/ic_baseline_supervisor_account_24"/>
+
+</menu>

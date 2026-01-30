@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Nút Yêu thích trên Toolbar -->
+    <item
+        android:id="@+id/chitietsanpham_menu_favorite"
+        android:icon="@drawable/ic_heart"
+        android:title="Yêu thích"
+        app:showAsAction="always" />
+
+</menu>

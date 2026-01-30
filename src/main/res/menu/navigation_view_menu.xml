@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:id="@+id/nviMessenger"
+        android:title="Messenger"
+        android:icon="@drawable/ic_baseline_supervisor_account_24"/>
+    <item android:id="@+id/nviMap"
+        android:title="Map"
+        android:icon="@drawable/outline_location_on_24"/>
+    <item android:id="@+id/nviphone"
+        android:title="phone"
+        android:icon="@drawable/ic_heart"/>
+
+    <item android:id="@+id/nviLogout"
+        android:title="Log out"
+        android:icon="@drawable/ic_logout"/>
+</menu>

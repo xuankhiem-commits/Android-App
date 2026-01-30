@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B0F12"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <!-- Logo -->
+        <ImageView
+            android:layout_width="180dp"
+            android:layout_height="160dp"
+            android:layout_gravity="center"
+            android:layout_marginBottom="28dp"
+            android:src="@drawable/logo_thuonghieu"
+            android:contentDescription="Logo thương hiệu" />
+
+        <!-- Tiêu đề -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Đăng ký tài khoản"
+            android:textColor="#C9A76B"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Email -->
+        <EditText
+            android:id="@+id/edtsdt1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="#C9A76B"
+            android:hint="Số Điện Thoại"
+            android:inputType="textEmailAddress"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#98A0A6" />
+
+        <!-- Tên đăng nhập -->
+        <EditText
+            android:id="@+id/edtEmail1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="#C9A76B"
+            android:hint="Email"
+            android:inputType="text"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#98A0A6" />
+
+        <!-- Mật khẩu -->
+        <EditText
+            android:id="@+id/edtPassword1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="#C9A76B"
+            android:hint="Mật khẩu"
+            android:inputType="textPassword"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#98A0A6" />
+
+        <EditText
+            android:id="@+id/edtTenKH1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="#C9A76B"
+            android:hint="Tên tài khoản"
+            android:inputType="textPersonName"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#98A0A6" />
+
+        <!-- Địa chỉ -->
+        <EditText
+            android:id="@+id/edtDiachi1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:backgroundTint="#C9A76B"
+            android:hint="Địa chỉ"
+            android:inputType="textPostalAddress"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#98A0A6" />
+
+        <!-- Nút đăng ký -->
+        <Button
+            android:id="@+id/btnRegis"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:backgroundTint="#C9A76B"
+            android:text="Đăng ký"
+            android:textColor="#0B0F12"
+            android:textStyle="bold" />
+
+        <!-- Nút hủy -->
+        <Button
+            android:id="@+id/btnCancel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#1A1E22"
+            android:text="Hủy"
+            android:textColor="#C9A76B" />
+
+    </LinearLayout>
+</ScrollView>

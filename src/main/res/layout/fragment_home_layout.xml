@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+            <ViewFlipper
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:id="@+id/viewflipper"/>
+            <androidx.recyclerview.widget.RecyclerView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/rvChudetrangsuc"/>
+            <!-- Khu vực cho sản phẩm bán chạy -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/tvTrangsucbanchay"
+                android:text="MUST HAVE"
+                android:textSize="20dp"
+                android:textColor="@color/white"
+                android:background="@color/background"/>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/rvTrangsucbanchay"/>
+            <!-- Khu vực cho sản phẩm mới -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/tvTrangsucmoi"
+                android:text="NEWS JEWELRY"
+                android:textSize="20dp"
+                android:textColor="@color/white"
+                android:background="@color/background"/>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/rvTrangsucmoi"/>
+            <!-- Khu vực mới cho Giá tăng dần -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/tvGiaTangDan"
+                android:text="PRICE INCREASES"
+                android:textSize="20dp"
+                android:textColor="@color/white"
+                android:background="@color/background"/>
+            <androidx.recyclerview.widget.RecyclerView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/rvGiaTangDan"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
